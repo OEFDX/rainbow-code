@@ -1,3 +1,6 @@
 from django.contrib import admin
 
-# Register your models here.
+from .models import Colour, Noun
+
+admin.site.register(Colour)
+admin.site.register(Noun)
